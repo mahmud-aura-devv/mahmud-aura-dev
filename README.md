@@ -1,9 +1,9 @@
 ## Hola, I'm [MahMUD!](https://www.facebook.com/mahmud.x07) 👋
 <h3 align="center">I am a student and developer from Bangladesh.</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=aura-mahmud&label=Views&color=blue&style=plastic" alt="aura-mahmud" /> </p>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=mahmud-aura-dev&label=Views&color=blue&style=plastic" alt="mahmud-aura-dev" /> </p>
 
-<a href="https://github.com/aura-mahmud">
+<a href="https://github.com/mahmud-aura-dev">
   <img align="left" alt="MahMUD's Github" width="30px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/github.svg" />
 </a>
 <a href="https://instagram.com/mahmud.x07">
@@ -31,7 +31,7 @@
 | :---: | :---: | :---: | :---: |
 | <a href="https://www.facebook.com/mahmudexe"><img src="https://raw.githubusercontent.com/ntkhang03/ntkhang03/main/sources/qr-fb.svg" width="200"/></a><p><b><a href="https://www.facebook.com/mahmudexe">MahMUD</a></b></p> | <a href="https://www.youtube.com/@mahmudx7"><img src="https://raw.githubusercontent.com/ntkhang03/ntkhang03/main/sources/qr-ytb.svg" width="200"/></a><p><b><a href="https://www.youtube.com/@mahmudx7">MahMUD</a></b></p> | <a href="https://wa.me/8801836298139"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" width="200"/></a><p><b><a href="https://wa.me/8801836298139">MahMUD</a></b></p> | <a href="https://mahmud-aura.is-a.dev/"><img src="https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" width="200"/></a><p><b><a href="https://mahmud-aura.is-a.dev/">mahmud-aura.is-a.dev</a></b></p> |
 
-[![GitHub: aura-mahmud](https://img.shields.io/github/followers/aura-mahmud?label=follow&style=social)](https://github.com/aura-mahmud)
+[![GitHub: mahmud-aura-dev](https://img.shields.io/github/followers/mahmud-aura-dev?label=follow&style=social)](https://github.com/mahmud-aura-dev)
 
 <!-- learned -->
 **Learned Languages and Frameworks:**
@@ -53,8 +53,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/aura-mahmud/hinata-downloader">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=aura-mahmud&repo=hinata-downloader&theme=github_dark" alt="Hinata Downloader"/>
+  <a href="https://github.com/mahmud-aura-dev/hinata-downloader">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=mahmud-aura-dev&repo=hinata-downloader&theme=github_dark" alt="Hinata Downloader"/>
   </a>
 </p>
 
@@ -65,7 +65,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/aura-mahmud/hinata-downloader">
+  <a href="https://github.com/mahmud-aura-dev/hinata-downloader">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   </a>
   <a href="https://www.npmjs.com/package/hinata-downloader">
@@ -90,23 +90,23 @@
 
 ## 📶 Github Stats
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=aura-mahmud">
+  <img src="https://github-profile-trophy.vercel.app/?username=mahmud-aura-dev">
   <br>
   <br>
   
-  <a href="https://github.com/aura-mahmud">
-    <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aura-mahmud&theme=blue-green" style="margin-top: 10px;"/>
+  <a href="https://github.com/mahmud-aura-dev">
+    <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahmud-aura-dev&theme=blue-green" style="margin-top: 10px;"/>
   </a>
   <br>
   <br>
   
-  <a href="https://github.com/aura-mahmud">
-    <img align="center" src="https://github-readme-stats.vercel.app/api?username=aura-mahmud&show_icons=true&theme=github_dark&line_height=27" alt="MahMUD's github stats" style="margin-top: 10px;"/>
+  <a href="https://github.com/mahmud-aura-dev">
+    <img align="center" src="https://github-readme-stats.vercel.app/api?username=mahmud-aura-dev&show_icons=true&theme=github_dark&line_height=27" alt="MahMUD's github stats" style="margin-top: 10px;"/>
   </a>
   <br>
   <br>
 
-  <a href="https://github.com/aura-mahmud/hinata-bot-v3">
-   <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=aura-mahmud&repo=HINATA&theme=github_dark" style="margin-top: 10px;"/>
+  <a href="https://github.com/mahmud-aura-dev/hinata-bot-v3">
+   <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=mahmud-aura-dev&repo=HINATA&theme=github_dark" style="margin-top: 10px;"/>
   </a>
 </p>
