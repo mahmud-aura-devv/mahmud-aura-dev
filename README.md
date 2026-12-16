@@ -4,28 +4,28 @@
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=mahmud-aura-dev&label=Views&color=blue&style=plastic" alt="mahmud-aura-dev" /> </p>
 
 <a href="https://github.com/mahmud-aura-dev">
-  <img align="left" alt="MahMUD's Github" width="30px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/github.svg" />
+  <img align="left" alt="MahMUD's Github" width="30px" src="https://cdn.simpleicons.org/github/8b949e" />
 </a>
 <a href="https://instagram.com/mahmud__aura">
-  <img align="left" alt="MahMUD's Instagram" width="30px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />
+  <img align="left" alt="MahMUD's Instagram" width="30px" src="https://cdn.simpleicons.org/instagram/E4405F" />
 </a>
 <a href="https://m.me/mahmud.aura.dev">
-  <img align="left" alt="MahMUD's Facebook" width="30px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/facebook.svg" />
+  <img align="left" alt="MahMUD's Facebook" width="30px" src="https://cdn.simpleicons.org/facebook/1877F2" />
 </a>
 <a href="https://www.youtube.com/@mahmud-aura">
-  <img align="left" alt="MahMUD's Youtube" width="30px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />
+  <img align="left" alt="MahMUD's Youtube" width="30px" src="https://cdn.simpleicons.org/youtube/FF0000" />
 </a>
 <a href="https://wa.me/8801836298139">
-  <img align="left" alt="MahMUD's WhatsApp" width="30px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/whatsapp.svg" />
+  <img align="left" alt="MahMUD's WhatsApp" width="30px" src="https://cdn.simpleicons.org/whatsapp/25D366" />
 </a>
 <a href="https://mahmud-aura.is-a.dev/">
-  <img align="left" alt="MahMUD's Portfolio" width="30px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/googlechrome.svg" />
+  <img align="left" alt="MahMUD's Portfolio" width="30px" src="https://cdn.simpleicons.org/googlechrome/4285F4" />
 </a>
 <a href="https://t.me/mahmudaura">
-  <img align="left" alt="MahMUD's Telegram" width="30px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/telegram.svg" />
+  <img align="left" alt="MahMUD's Telegram" width="30px" src="https://cdn.simpleicons.org/telegram/26A5E4" />
 </a>
 <a href="mailto:mahmudauradev@gmail.com">
-  <img align="left" alt="MahMUD's Gmail" width="30px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/gmail.svg" />
+  <img align="left" alt="MahMUD's Gmail" width="30px" src="https://cdn.simpleicons.org/gmail/EA4335" />
 </a>
 
 <br/>
@@ -33,29 +33,9 @@
 
 ## 📫 How to reach me:
 
-| Platform | Contact |
-| :--- | :--- |
-| 🌐 Portfolio | [mahmud-aura.is-a.dev](https://mahmud-aura.is-a.dev/) |
-| 💬 WhatsApp | [@mahmud.aura](https://wa.me/8801836298139) |
-| 📘 Facebook | [m.me/mahmud.aura.dev](https://m.me/mahmud.aura.dev) |
-| ✈️ Telegram | [@mahmudaura](https://t.me/mahmudaura) |
-| 📸 Instagram | [mahmud__aura](https://instagram.com/mahmud__aura) |
-| 📧 Gmail | [mahmudauradev@gmail.com](mailto:mahmudauradev@gmail.com) |
-| 📞 Contact Number | [01836298139](tel:+8801836298139) |
-| ▶️ YouTube | [@mahmud-aura](https://www.youtube.com/@mahmud-aura) |
-
-<table align="center">
-<tr>
-<td align="center"><a href="https://m.me/mahmud.aura.dev"><img src="https://quickchart.io/qr?text=https%3A%2F%2Fm.me%2Fmahmud.aura.dev&size=200&margin=2&ecLevel=H&centerImageUrl=https%3A%2F%2Fimg.icons8.com%2Fcolor%2F96%2Ffacebook-new.png&centerImageSizeRatio=0.25" width="150" alt="Facebook QR"/></a><br/><b>Facebook</b></td>
-<td align="center"><a href="https://wa.me/8801836298139"><img src="https://quickchart.io/qr?text=https%3A%2F%2Fwa.me%2F8801836298139&size=200&margin=2&ecLevel=H&centerImageUrl=https%3A%2F%2Fimg.icons8.com%2Fcolor%2F96%2Fwhatsapp--v1.png&centerImageSizeRatio=0.25" width="150" alt="WhatsApp QR"/></a><br/><b>WhatsApp</b></td>
-<td align="center"><a href="https://t.me/mahmudaura"><img src="https://quickchart.io/qr?text=https%3A%2F%2Ft.me%2Fmahmudaura&size=200&margin=2&ecLevel=H&centerImageUrl=https%3A%2F%2Fimg.icons8.com%2Fcolor%2F96%2Ftelegram-app--v1.png&centerImageSizeRatio=0.25" width="150" alt="Telegram QR"/></a><br/><b>Telegram</b></td>
-</tr>
-<tr>
-<td align="center"><a href="https://instagram.com/mahmud__aura"><img src="https://quickchart.io/qr?text=https%3A%2F%2Finstagram.com%2Fmahmud__aura&size=200&margin=2&ecLevel=H&centerImageUrl=https%3A%2F%2Fimg.icons8.com%2Fcolor%2F96%2Finstagram-new--v1.png&centerImageSizeRatio=0.25" width="150" alt="Instagram QR"/></a><br/><b>Instagram</b></td>
-<td align="center"><a href="https://www.youtube.com/@mahmud-aura"><img src="https://quickchart.io/qr?text=https%3A%2F%2Fwww.youtube.com%2F%40mahmud-aura&size=200&margin=2&ecLevel=H&centerImageUrl=https%3A%2F%2Fimg.icons8.com%2Fcolor%2F96%2Fyoutube-play.png&centerImageSizeRatio=0.25" width="150" alt="YouTube QR"/></a><br/><b>YouTube</b></td>
-<td align="center"><a href="https://mahmud-aura.is-a.dev/"><img src="https://quickchart.io/qr?text=https%3A%2F%2Fmahmud-aura.is-a.dev%2F&size=200&margin=2&ecLevel=H&centerImageUrl=https%3A%2F%2Fimg.icons8.com%2Fcolor%2F96%2Fdomain--v1.png&centerImageSizeRatio=0.25" width="150" alt="Portfolio QR"/></a><br/><b>Portfolio</b></td>
-</tr>
-</table>
+| Facebook | YouTube | WhatsApp | Telegram | Instagram | Portfolio | Gmail | Contact |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| <a href="https://m.me/mahmud.aura.dev"><img src="https://quickchart.io/qr?text=https%3A%2F%2Fm.me%2Fmahmud.aura.dev&size=300&margin=2&ecLevel=H&centerImageUrl=https%3A%2F%2Fimg.icons8.com%2Fcolor%2F96%2Ffacebook-new.png&centerImageSizeRatio=0.35" width="200" alt="Facebook QR"/></a><p><b><a href="https://m.me/mahmud.aura.dev">m.me/mahmud.aura.dev</a></b></p> | <a href="https://www.youtube.com/@mahmud-aura"><img src="https://quickchart.io/qr?text=https%3A%2F%2Fwww.youtube.com%2F%40mahmud-aura&size=300&margin=2&ecLevel=H&centerImageUrl=https%3A%2F%2Fimg.icons8.com%2Fcolor%2F96%2Fyoutube-play.png&centerImageSizeRatio=0.35" width="200" alt="YouTube QR"/></a><p><b><a href="https://www.youtube.com/@mahmud-aura">@mahmud-aura</a></b></p> | <a href="https://wa.me/8801836298139"><img src="https://quickchart.io/qr?text=https%3A%2F%2Fwa.me%2F8801836298139&size=300&margin=2&ecLevel=H&centerImageUrl=https%3A%2F%2Fimg.icons8.com%2Fcolor%2F96%2Fwhatsapp--v1.png&centerImageSizeRatio=0.35" width="200" alt="WhatsApp QR"/></a><p><b><a href="https://wa.me/8801836298139">@mahmud.aura</a></b></p> | <a href="https://t.me/mahmudaura"><img src="https://quickchart.io/qr?text=https%3A%2F%2Ft.me%2Fmahmudaura&size=300&margin=2&ecLevel=H&centerImageUrl=https%3A%2F%2Fimg.icons8.com%2Fcolor%2F96%2Ftelegram-app--v1.png&centerImageSizeRatio=0.35" width="200" alt="Telegram QR"/></a><p><b><a href="https://t.me/mahmudaura">@mahmudaura</a></b></p> | <a href="https://instagram.com/mahmud__aura"><img src="https://quickchart.io/qr?text=https%3A%2F%2Finstagram.com%2Fmahmud__aura&size=300&margin=2&ecLevel=H&centerImageUrl=https%3A%2F%2Fimg.icons8.com%2Fcolor%2F96%2Finstagram-new--v1.png&centerImageSizeRatio=0.35" width="200" alt="Instagram QR"/></a><p><b><a href="https://instagram.com/mahmud__aura">mahmud__aura</a></b></p> | <a href="https://mahmud-aura.is-a.dev/"><img src="https://quickchart.io/qr?text=https%3A%2F%2Fmahmud-aura.is-a.dev%2F&size=300&margin=2&ecLevel=H&centerImageUrl=https%3A%2F%2Fimg.icons8.com%2Fcolor%2F96%2Fdomain--v1.png&centerImageSizeRatio=0.35" width="200" alt="Portfolio QR"/></a><p><b><a href="https://mahmud-aura.is-a.dev/">mahmud-aura.is-a.dev</a></b></p> | <a href="mailto:mahmudauradev@gmail.com"><img src="https://quickchart.io/qr?text=mailto%3Amahmudauradev%40gmail.com&size=300&margin=2&ecLevel=H&centerImageUrl=https%3A%2F%2Fimg.icons8.com%2Fcolor%2F96%2Fgmail-new.png&centerImageSizeRatio=0.35" width="200" alt="Gmail QR"/></a><p><b><a href="mailto:mahmudauradev@gmail.com">mahmudauradev@gmail.com</a></b></p> | <a href="tel:+8801836298139"><img src="https://quickchart.io/qr?text=tel%3A%2B8801836298139&size=300&margin=2&ecLevel=H&centerImageUrl=https%3A%2F%2Fimg.icons8.com%2Fcolor%2F96%2Fphone.png&centerImageSizeRatio=0.35" width="200" alt="Contact QR"/></a><p><b><a href="tel:+8801836298139">01836298139</a></b></p> |
 
 [![GitHub: mahmud-aura-dev](https://img.shields.io/github/followers/mahmud-aura-dev?label=follow&style=social)](https://github.com/mahmud-aura-dev)
 
