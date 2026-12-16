@@ -12,7 +12,7 @@
 <a href="https://m.me/mahmud.aura.dev">
   <img align="left" alt="MahMUD's Facebook" width="30px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/facebook.svg" />
 </a>
-<a href="https://www.youtube.com/@mahmudx7">
+<a href="https://www.youtube.com/@mahmud-aura">
   <img align="left" alt="MahMUD's Youtube" width="30px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />
 </a>
 <a href="https://wa.me/8801836298139">
@@ -42,18 +42,18 @@
 | 📸 Instagram | [mahmud__aura](https://instagram.com/mahmud__aura) |
 | 📧 Gmail | [mahmudauradev@gmail.com](mailto:mahmudauradev@gmail.com) |
 | 📞 Contact Number | [01836298139](tel:+8801836298139) |
-| ▶️ YouTube | [@mahmudx7](https://www.youtube.com/@mahmudx7) |
+| ▶️ YouTube | [@mahmud-aura](https://www.youtube.com/@mahmud-aura) |
 
 <table align="center">
 <tr>
-<td align="center"><a href="https://m.me/mahmud.aura.dev"><img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&margin=10&data=https%3A%2F%2Fm.me%2Fmahmud.aura.dev" width="150" alt="Facebook QR"/></a><br/><b>Facebook</b></td>
-<td align="center"><a href="https://wa.me/8801836298139"><img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&margin=10&data=https%3A%2F%2Fwa.me%2F8801836298139" width="150" alt="WhatsApp QR"/></a><br/><b>WhatsApp</b></td>
-<td align="center"><a href="https://t.me/mahmudaura"><img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&margin=10&data=https%3A%2F%2Ft.me%2Fmahmudaura" width="150" alt="Telegram QR"/></a><br/><b>Telegram</b></td>
+<td align="center"><a href="https://m.me/mahmud.aura.dev"><img src="https://quickchart.io/qr?text=https%3A%2F%2Fm.me%2Fmahmud.aura.dev&size=200&margin=2&ecLevel=H&centerImageUrl=https%3A%2F%2Fimg.icons8.com%2Fcolor%2F96%2Ffacebook-new.png&centerImageSizeRatio=0.25" width="150" alt="Facebook QR"/></a><br/><b>Facebook</b></td>
+<td align="center"><a href="https://wa.me/8801836298139"><img src="https://quickchart.io/qr?text=https%3A%2F%2Fwa.me%2F8801836298139&size=200&margin=2&ecLevel=H&centerImageUrl=https%3A%2F%2Fimg.icons8.com%2Fcolor%2F96%2Fwhatsapp--v1.png&centerImageSizeRatio=0.25" width="150" alt="WhatsApp QR"/></a><br/><b>WhatsApp</b></td>
+<td align="center"><a href="https://t.me/mahmudaura"><img src="https://quickchart.io/qr?text=https%3A%2F%2Ft.me%2Fmahmudaura&size=200&margin=2&ecLevel=H&centerImageUrl=https%3A%2F%2Fimg.icons8.com%2Fcolor%2F96%2Ftelegram-app--v1.png&centerImageSizeRatio=0.25" width="150" alt="Telegram QR"/></a><br/><b>Telegram</b></td>
 </tr>
 <tr>
-<td align="center"><a href="https://instagram.com/mahmud__aura"><img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&margin=10&data=https%3A%2F%2Finstagram.com%2Fmahmud__aura" width="150" alt="Instagram QR"/></a><br/><b>Instagram</b></td>
-<td align="center"><a href="https://www.youtube.com/@mahmudx7"><img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&margin=10&data=https%3A%2F%2Fwww.youtube.com%2F%40mahmudx7" width="150" alt="YouTube QR"/></a><br/><b>YouTube</b></td>
-<td align="center"><a href="https://mahmud-aura.is-a.dev/"><img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&margin=10&data=https%3A%2F%2Fmahmud-aura.is-a.dev%2F" width="150" alt="Portfolio QR"/></a><br/><b>Portfolio</b></td>
+<td align="center"><a href="https://instagram.com/mahmud__aura"><img src="https://quickchart.io/qr?text=https%3A%2F%2Finstagram.com%2Fmahmud__aura&size=200&margin=2&ecLevel=H&centerImageUrl=https%3A%2F%2Fimg.icons8.com%2Fcolor%2F96%2Finstagram-new--v1.png&centerImageSizeRatio=0.25" width="150" alt="Instagram QR"/></a><br/><b>Instagram</b></td>
+<td align="center"><a href="https://www.youtube.com/@mahmud-aura"><img src="https://quickchart.io/qr?text=https%3A%2F%2Fwww.youtube.com%2F%40mahmud-aura&size=200&margin=2&ecLevel=H&centerImageUrl=https%3A%2F%2Fimg.icons8.com%2Fcolor%2F96%2Fyoutube-play.png&centerImageSizeRatio=0.25" width="150" alt="YouTube QR"/></a><br/><b>YouTube</b></td>
+<td align="center"><a href="https://mahmud-aura.is-a.dev/"><img src="https://quickchart.io/qr?text=https%3A%2F%2Fmahmud-aura.is-a.dev%2F&size=200&margin=2&ecLevel=H&centerImageUrl=https%3A%2F%2Fimg.icons8.com%2Fcolor%2F96%2Fdomain--v1.png&centerImageSizeRatio=0.25" width="150" alt="Portfolio QR"/></a><br/><b>Portfolio</b></td>
 </tr>
 </table>
 
