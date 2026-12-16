@@ -79,6 +79,9 @@
   <a href="https://www.npmjs.com/package/hinata-downloader">
     <img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="npm">
   </a>
+  <a href="https://mahmud-aura.is-a.dev/download">
+    <img src="https://img.shields.io/badge/Website-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Download Website">
+  </a>
 </p>
 
 ---
